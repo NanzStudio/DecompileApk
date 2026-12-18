@@ -1,0 +1,180 @@
+{
+    "c2array": true,
+    "size": [
+        10,
+        5,
+        1
+    ],
+    "data": [
+        [
+            [
+                1000000
+            ],
+            [
+                550000
+            ],
+            [
+                "IndieCade"
+            ],
+            [
+                "Los Angeles, USA"
+            ],
+            [
+                8
+            ]
+        ],
+        [
+            [
+                1250000
+            ],
+            [
+                675000
+            ],
+            [
+                "Brasil Game Show"
+            ],
+            [
+                "São Paulo, Brazil"
+            ],
+            [
+                10
+            ]
+        ],
+        [
+            [
+                2800000
+            ],
+            [
+                1250000
+            ],
+            [
+                "ChinaJoy"
+            ],
+            [
+                "Shanghai, China"
+            ],
+            [
+                18
+            ]
+        ],
+        [
+            [
+                3500000
+            ],
+            [
+                1450000
+            ],
+            [
+                "SXSW Gaming Expo"
+            ],
+            [
+                "Austin, USA"
+            ],
+            [
+                20
+            ]
+        ],
+        [
+            [
+                5200000
+            ],
+            [
+                2700000
+            ],
+            [
+                "GDC (Game Developers Conference)"
+            ],
+            [
+                "San Francisco, USA"
+            ],
+            [
+                27
+            ]
+        ],
+        [
+            [
+                5800000
+            ],
+            [
+                2900000
+            ],
+            [
+                "Eurogamer Expo"
+            ],
+            [
+                "London, UK"
+            ],
+            [
+                30
+            ]
+        ],
+        [
+            [
+                10000000
+            ],
+            [
+                6250000
+            ],
+            [
+                "BlizzCon"
+            ],
+            [
+                "Anaheim, USA"
+            ],
+            [
+                40
+            ]
+        ],
+        [
+            [
+                14800000
+            ],
+            [
+                7650000
+            ],
+            [
+                "Paris Games Week"
+            ],
+            [
+                "Paris, France"
+            ],
+            [
+                42
+            ]
+        ],
+        [
+            [
+                18000000
+            ],
+            [
+                9350000
+            ],
+            [
+                "E3"
+            ],
+            [
+                "Los Angeles, USA"
+            ],
+            [
+                48
+            ]
+        ],
+        [
+            [
+                25000000
+            ],
+            [
+                12800000
+            ],
+            [
+                "Gamescom Tokyo Game Show"
+            ],
+            [
+                "Tokyo, Japan"
+            ],
+            [
+                55
+            ]
+        ]
+    ]
+}

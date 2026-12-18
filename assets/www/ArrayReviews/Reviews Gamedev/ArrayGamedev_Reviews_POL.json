@@ -1,0 +1,1512 @@
+{
+    "c2array": true,
+    "size": [
+        1,
+        500,
+        1
+    ],
+    "data": [
+        [
+            [
+                "Całkowicie nie spełniło oczekiwań, rozczarowany."
+            ],
+            [
+                "To było straszne, nie polecam."
+            ],
+            [
+                "Nie widzę nic dobrego w tym."
+            ],
+            [
+                "To wręcz strata czasu."
+            ],
+            [
+                "Bardzo nudne, ledwo wytrzymałem."
+            ],
+            [
+                "Absolutnie nie warte tego."
+            ],
+            [
+                "Żałuję, że wydałem na to pieniądze."
+            ],
+            [
+                "To najgorsze, co próbowałem."
+            ],
+            [
+                "Brak jakiejkolwiek przyjemności z procesu."
+            ],
+            [
+                "Po prostu obrzydliwe, nie rozumiem, jak może się to komuś podobać."
+            ],
+            [
+                "Bardzo niski poziom, zdecydowanie nie dla mnie."
+            ],
+            [
+                "Kategorycznie nie polecam, zbyt złe doświadczenie."
+            ],
+            [
+                "Brak słów, by opisać, jak to złe."
+            ],
+            [
+                "Wrażenie, że stworzono to na szybko, bez wysiłku."
+            ],
+            [
+                "Całkowicie rozczarowany, oczekiwałem więcej."
+            ],
+            [
+                "Nigdy więcej nie wrócę do tego."
+            ],
+            [
+                "Nie widziałem w tym żadnego sensu."
+            ],
+            [
+                "Nawet przy dużych zniżkach nie polecam."
+            ],
+            [
+                "Nie podobało mi się od samego początku."
+            ],
+            [
+                "To najgorsze doświadczenie od dłuższego czasu."
+            ],
+            [
+                "Mogło być lepiej, ale niestety."
+            ],
+            [
+                "Bardzo przeciętne, nie zrobiło wrażenia."
+            ],
+            [
+                "Byłoby w porządku, ale coś poszło nie tak."
+            ],
+            [
+                "Oczekiwałem więcej, a dostałem mniej."
+            ],
+            [
+                "Nie jest tak źle, ale i tak jestem rozczarowany."
+            ],
+            [
+                "Są problemy, które psują ogólne wrażenie."
+            ],
+            [
+                "Nie aż tak strasznie, ale na pewno nie polecam."
+            ],
+            [
+                "Po prostu mi nie podeszło, to nie moje."
+            ],
+            [
+                "Chyba starali się, ale efekt pozostawia wiele do życzenia."
+            ],
+            [
+                "Nie podobało mi się, ale coś uratowało sytuację."
+            ],
+            [
+                "Jakoś to było, nie wzbudziło zainteresowania."
+            ],
+            [
+                "Trudno nazwać to dobrym doświadczeniem."
+            ],
+            [
+                "Próbowałem, ale szybko się znudziło."
+            ],
+            [
+                "Jeśli się przyczepić, to naprawdę źle."
+            ],
+            [
+                "Są pewne zalety, ale jest ich mało."
+            ],
+            [
+                "Źle, ale do przeżycia."
+            ],
+            [
+                "Nie najgorsze, co widziałem, ale daleko od najlepszego."
+            ],
+            [
+                "Nie mogę powiedzieć, że jestem zadowolony."
+            ],
+            [
+                "Może komuś się spodoba, ale na pewno nie mnie."
+            ],
+            [
+                "Po prostu nie moje, niestety."
+            ],
+            [
+                "Nic nadzwyczajnego, całkiem przeciętne."
+            ],
+            [
+                "Było w porządku, ale bez zachwytu."
+            ],
+            [
+                "Całkiem znośne, ale nie chcę próbować po raz drugi."
+            ],
+            [
+                "Na raz, nic szczególnego."
+            ],
+            [
+                "Nieźle, ale nie świetnie."
+            ],
+            [
+                "Są interesujące momenty, ale całość jest przeciętna."
+            ],
+            [
+                "Czegoś brakowało do pełnej przyjemności."
+            ],
+            [
+                "Średni poziom, nic zaskakującego."
+            ],
+            [
+                "Można spróbować, ale nie oczekuj za dużo."
+            ],
+            [
+                "Nie złe, ale i nie dobre."
+            ],
+            [
+                "Całkiem zwykłe doświadczenie, bez specjalnych emocji."
+            ],
+            [
+                "Na trójkę, jest lepiej."
+            ],
+            [
+                "Można spróbować, jeśli nie masz nic do roboty."
+            ],
+            [
+                "Nie było ani ekscytacji, ani rozczarowania."
+            ],
+            [
+                "Całkiem akceptowalne, ale bez wyjątkowości."
+            ],
+            [
+                "Zadowalające, ale nie więcej."
+            ],
+            [
+                "W porządku, ale nie chcę tego powtórzyć."
+            ],
+            [
+                "Średnie, ale w sumie okej."
+            ],
+            [
+                "Szczerze mówiąc, nic szczególnego nie zapamiętałem."
+            ],
+            [
+                "Jakoś tak, całkiem okej."
+            ],
+            [
+                "Było przyjemnie, zostawiło pozytywne emocje."
+            ],
+            [
+                "Nie idealne, ale w sumie dobra rzecz."
+            ],
+            [
+                "Polecam spróbować, całkiem przyzwoite."
+            ],
+            [
+                "Podobało mi się, choć nie bez wad."
+            ],
+            [
+                "Całkiem dobre doświadczenie, mogę polecić."
+            ],
+            [
+                "Dosyć wciągające, nie rozczarowany."
+            ],
+            [
+                "Wiele pozytywnych momentów, jestem zadowolony."
+            ],
+            [
+                "Miło spędziłem czas, dobry wybór."
+            ],
+            [
+                "Ma swoje plusy, mi się spodobało."
+            ],
+            [
+                "Dobra rzecz, mogę polecić znajomym."
+            ],
+            [
+                "Zostałem zadowolony, dobry poziom."
+            ],
+            [
+                "Świetnie spędziłem czas, polecam."
+            ],
+            [
+                "To było dobre, choć nie bez błędów."
+            ],
+            [
+                "Bardzo godna opcja, podobało mi się."
+            ],
+            [
+                "Dobre doświadczenie, mogę pochwalić."
+            ],
+            [
+                "Mogę polecić, całkiem godne uwagi."
+            ],
+            [
+                "Całkiem imponujące, cieszę się, że spróbowałem."
+            ],
+            [
+                "Ma swoje wady, ale ogólnie jest dobrze."
+            ],
+            [
+                "Zadowolony, polecam."
+            ],
+            [
+                "Całkiem solidne, zadowolony z wyboru."
+            ],
+            [
+                "Naprawdę mi się podobało, bardzo godna opcja."
+            ],
+            [
+                "Wspaniale, miałem ogromną przyjemność."
+            ],
+            [
+                "Nie bez wad, ale bardzo pozytywne wrażenie."
+            ],
+            [
+                "To było naprawdę świetne, mogę śmiało polecić."
+            ],
+            [
+                "Bardzo podobało mi się, powyżej średniej."
+            ],
+            [
+                "Świetne doświadczenie, trochę zabrakło do ideału."
+            ],
+            [
+                "Świetnie spędziłem czas, z radością spróbuję ponownie."
+            ],
+            [
+                "Są małe niedociągnięcia, ale ogólne wrażenie świetne."
+            ],
+            [
+                "Bardzo dobry poziom, zdecydowanie wart uwagi."
+            ],
+            [
+                "Wiele pozytywnych momentów, polecam."
+            ],
+            [
+                "Zostałem zadowolony, było na wysokim poziomie."
+            ],
+            [
+                "Prawie idealne, bardzo mi się podobało."
+            ],
+            [
+                "Cieszę się, że spróbowałem, to było warte czasu."
+            ],
+            [
+                "Dostojny wybór, miło się zaskoczyłem."
+            ],
+            [
+                "Wrażenie doskonałe, jest za co pochwalić."
+            ],
+            [
+                "Bardzo wciągające, mogę tylko pochwalić."
+            ],
+            [
+                "Prawie cudowne, ale trochę zabrakło do pełnego zachwytu."
+            ],
+            [
+                "Wspaniale, na pewno spróbuję jeszcze raz."
+            ],
+            [
+                "Bardzo jakościowe doświadczenie, spełniło oczekiwania."
+            ],
+            [
+                "Oceniłbym to jako bliskie idealnemu, bardzo dobrze!"
+            ],
+            [
+                "Bardzo podobało mi się, sama przyjemność!"
+            ],
+            [
+                "Wspaniałe, polecam każdemu."
+            ],
+            [
+                "To było niesamowite, jestem zachwycony."
+            ],
+            [
+                "Po prostu fantastyczne, lepszego się nie spodziewałem."
+            ],
+            [
+                "Niesamowicie dobrze, wrażenia na najwyższym poziomie."
+            ],
+            [
+                "Świetne doświadczenie, jestem w pełni zadowolony."
+            ],
+            [
+                "Zdumiewająco, bardzo dobra robota."
+            ],
+            [
+                "Polecam wszystkim, to prawdziwy skarb!"
+            ],
+            [
+                "Doskonale, emocje sięgają zenitu."
+            ],
+            [
+                "Brawo, to naprawdę warte uwagi!"
+            ],
+            [
+                "Nie spodziewałem się, że będzie aż tak fajnie."
+            ],
+            [
+                "Zachwyt, po prostu świetnie."
+            ],
+            [
+                "Pełne zachwyty, chce się więcej i więcej."
+            ],
+            [
+                "Bardzo dobra robota, wszystkim polecam."
+            ],
+            [
+                "Arcydzieło, absolutnie zasługuje na uwagę."
+            ],
+            [
+                "Bez zarzutu, warto podkreślić jakość."
+            ],
+            [
+                "Po prostu najlepsze doświadczenie, jakie miałem."
+            ],
+            [
+                "Wspaniale, po prostu brak słów!"
+            ],
+            [
+                "To było niezapomniane, jestem zachwycony."
+            ],
+            [
+                "Absolutnie fantastyczne, najlepsze z tego, co widziałem."
+            ],
+            [
+                "Tematyka i gatunek zupełnie się nie łączą, wynik rozczarowujący."
+            ],
+            [
+                "To jedna z najgorszych decyzji wyboru gatunku i tematyki, jakie widziałem."
+            ],
+            [
+                "Absolutnie nietrafione połączenie, wszystko wydaje się niezrównoważone."
+            ],
+            [
+                "Gatunek i tematyka wyglądają dziwnie razem, nie wzbudza to zainteresowania."
+            ],
+            [
+                "Decyzja o połączeniu gatunku i tematyki wydaje się surowa, nie udało się osiągnąć harmonii."
+            ],
+            [
+                "Słaba próba połączenia gatunku i tematyki, oczekiwałem więcej."
+            ],
+            [
+                "Połączenie gatunku i tematyki wygląda całkiem przyzwoicie, choć nie zaskakuje."
+            ],
+            [
+                "Całkiem dobrze, ale nie mogę powiedzieć, że połączenie gatunku i tematyki wyszło w pełni."
+            ],
+            [
+                "Średni wynik: są ciekawe momenty, ale ogólnie nic nadzwyczajnego."
+            ],
+            [
+                "Tematyka i gatunek dobrze się łączą, wyszło ciekawie."
+            ],
+            [
+                "Bardzo dobra robota, czuć, że włożono dużo wysiłku w dopasowanie gatunku i tematyki."
+            ],
+            [
+                "Podobało mi się, jak tematyka uzupełnia gatunek, choć nie bez drobnych minusów."
+            ],
+            [
+                "Wspaniałe połączenie gatunku i tematyki, wszystko wyszło bardzo organicznie."
+            ],
+            [
+                "To po prostu niesamowity przykład udanego wyboru gatunku i tematyki, czysta przyjemność."
+            ],
+            [
+                "Gatunek i tematyka idealnie się uzupełniają, czuć najwyższy poziom."
+            ],
+            [
+                "Wybór platformy i gatunku okazał się bardzo nietrafiony, całkowicie niewygodny."
+            ],
+            [
+                "To najgorszy przykład połączenia gatunku i platformy, jaki widziałem."
+            ],
+            [
+                "Absolutnie niewygodny i nieodpowiedni wybór, nic dobrego z tego nie wyszło."
+            ],
+            [
+                "Gatunek i platforma źle się łączą, nie daje się czerpać przyjemności z procesu."
+            ],
+            [
+                "Nieudana próba połączenia platformy i gatunku, oczekiwałem więcej."
+            ],
+            [
+                "Takie połączenie wygląda słabo, zdecydowanie można było to zrobić lepiej."
+            ],
+            [
+                "Połączenie platformy i gatunku wygląda średnio, nic specjalnego."
+            ],
+            [
+                "Nieźle, ale nie mogę powiedzieć, że to robi wrażenie."
+            ],
+            [
+                "Na raz wystarczy, chociaż wybór platformy pod gatunek mógłby być lepszy."
+            ],
+            [
+                "Bardzo dobrze pasuje do gatunku, wygodnie i przyjemnie."
+            ],
+            [
+                "Dobry wybór platformy, gatunek świetnie się rozwija."
+            ],
+            [
+                "Podobało mi się, jak gatunek i platforma się uzupełniają."
+            ],
+            [
+                "Świetne połączenie gatunku i platformy, gra się świetnie."
+            ],
+            [
+                "To doskonały przykład, jak dobrze dobrać platformę do gatunku."
+            ],
+            [
+                "Wszystko idealnie zbalansowane, platforma i gatunek uzupełniają się nawzajem."
+            ],
+            [
+                "Platforma i wiekowa kategoria całkowicie się nie łączą, to porażka."
+            ],
+            [
+                "Bardzo nietrafiony wybór, platforma wcale nie pasuje do takiego wieku odbiorcy."
+            ],
+            [
+                "Niejasna decyzja, wcale nie uwzględnia się odbiorców platformy."
+            ],
+            [
+                "Platforma i kategoria wiekowa wyglądają dziwnie razem, budzą zdziwienie."
+            ],
+            [
+                "Takie połączenie wydaje się nieprzemyślane, wygląda nieprzekonująco."
+            ],
+            [
+                "Nie najlepsza decyzja, choć mogło być gorzej."
+            ],
+            [
+                "Całkiem dobrze, chociaż platforma mogła być lepsza."
+            ],
+            [
+                "Połączenie kategorii wiekowej i platformy wygląda przyzwoicie, ale bez entuzjazmu."
+            ],
+            [
+                "Normalne rozwiązanie, ale czuć, że można było osiągnąć więcej."
+            ],
+            [
+                "Platforma i kategoria wiekowa dobrze się łączą, wygląda to dobrze."
+            ],
+            [
+                "Całkiem niezłe połączenie, uwzględnia odbiorców."
+            ],
+            [
+                "Dobre przemyślane rozwiązanie, podobało mi się."
+            ],
+            [
+                "Wspaniały wybór platformy pod kategorię wiekową, bardzo harmonijne."
+            ],
+            [
+                "Wszystko przemyślane, platforma i kategoria idealnie pasują do siebie."
+            ],
+            [
+                "To doskonały przykład, jak dobrze dobrać platformę do odbiorców."
+            ],
+            [
+                "W ogóle mnie to nie zachwyciło, mam wrażenie, że to było już całkiem niedawno."
+            ],
+            [
+                "Brak świeżości, gatunek i tematyka powielają to, co już się znudziło."
+            ],
+            [
+                "Wrażenie deja vu, zupełnie nieinteresujące powtarzanie tego samego."
+            ],
+            [
+                "Całkowicie jednolite, takie połączenie już się przejadło."
+            ],
+            [
+                "Nie było wrażenia nowości, wszystko zbyt przewidywalne i nudne."
+            ],
+            [
+                "Czuć, że silnik pochłonął zbyt wiele wysiłku, chociaż to nie jest tak ważne dla gry."
+            ],
+            [
+                "Silnik wygląda na skomplikowany, ale to wcale nie poprawia ogólnego wrażenia z gry."
+            ],
+            [
+                "Przepracowali silnik, a reszta po prostu nie zdążyła się zrealizować."
+            ],
+            [
+                "Silnik wygląda na niedopracowany, wyraźnie nie poświęcono mu odpowiedniej uwagi."
+            ],
+            [
+                "Wrażenie, że połowa funkcji działa nieprawidłowo, należało poświęcić więcej czasu silnikowi."
+            ],
+            [
+                "Całkowicie nieinteresujące, cała gra cierpi z powodu niedopracowanego silnika."
+            ],
+            [
+                "Silnik działa przyzwoicie, ale widać, że można było zrobić to lepiej z dodatkowym czasem."
+            ],
+            [
+                "Całkiem grywalne, ale niektóre aspekty silnika ewidentnie wymagają dopracowania i szlifowania."
+            ],
+            [
+                "Wrażenie, że silnik nie wykorzystuje pełnego potencjału gry, mogliby dopracować szczegóły."
+            ],
+            [
+                "Silnik wykonany na wysokim poziomie, widać, że wysiłki i czas zostały dobrze wykorzystane."
+            ],
+            [
+                "Świetnie opracowany aspekt silnika gry, wszystko działa stabilnie i bez zarzutów."
+            ],
+            [
+                "Silnik zachwyca płynnością i funkcjonalnością, wyraźnie włożono dużo czasu i wysiłku."
+            ],
+            [
+                "Rozgrywka została skomplikowana, a to wcale nie było potrzebne, lepiej byłoby poświęcić uwagę innym aspektom."
+            ],
+            [
+                "Czuć, że przesadzili z mechanikami, należało zwrócić uwagę na inne aspekty gry."
+            ],
+            [
+                "Za dużo czasu spędzono na dopracowaniu procesu, a reszta została niedokończona."
+            ],
+            [
+                "Rozgrywka jest zbyt jednolita, trzeba było więcej czasu poświęcić na tworzenie interesujących mechanik."
+            ],
+            [
+                "Proces gry wydaje się niedopracowany i źle przemyślany, zdecydowanie nie dopracowano aspektu rozgrywki."
+            ],
+            [
+                "Wrażenie, że deweloperzy poświęcili zbyt mało uwagi różnorodności rozgrywki."
+            ],
+            [
+                "Rozgrywka całkiem interesująca, ale brakuje jej głębi i różnorodności."
+            ],
+            [
+                "Są dobre momenty, ale ogólnie widać brak czasu na dopracowanie szczegółów rozgrywki."
+            ],
+            [
+                "W porządku, ale chciałoby się więcej wysiłku w tworzeniu wciągającej rozgrywki."
+            ],
+            [
+                "Rozgrywka dopracowana w szczegółach, gra wciąga od pierwszych minut."
+            ],
+            [
+                "Widać, że deweloperzy poświęcili dużo czasu na stworzenie interesującej i zrównoważonej rozgrywki."
+            ],
+            [
+                "Rozgrywka świetna, wszystko działa harmonijnie, wysiłki nie poszły na marne."
+            ],
+            [
+                "Na fabułę poświęcono zbyt dużo czasu, przez co gra wydaje się przeciążona."
+            ],
+            [
+                "Historia i fabuła są skomplikowane i przesadnie szczegółowe, w innych miejscach widać brak uwagi."
+            ],
+            [
+                "Wydaje się, że questy i fabuła przyciągnęły całe zainteresowanie, zapomniano o reszcie."
+            ],
+            [
+                "Fabularnie wygląda to banalnie i nudno, brakuje czasu na dopracowanie szczegółów."
+            ],
+            [
+                "Questy zbyt jednolite, wrażenie, że zostały zrobione na szybko."
+            ],
+            [
+                "Całkowite rozczarowanie, fabule zdecydowanie nie poświęcono odpowiedniej uwagi."
+            ],
+            [
+                "Historia ciekawa, ale miejscami wydaje się niedopracowana, trzeb"
+            ],
+            [
+                "Dość dobre zadania, ale brakuje głębi i oryginalności."
+            ],
+            [
+                "Ogólnie w porządku, ale czuć, że fabuła mogła być lepsza przy dodatkowym czasie."
+            ],
+            [
+                "Fabuła niesamowita, każdy detal przemyślany, wysiłki zdecydowanie się opłaciły."
+            ],
+            [
+                "Zadania wciągające i różnorodne, widać, że poświęcono im dużo uwagi."
+            ],
+            [
+                "Historia wyszła głęboka i wciągająca, świetny wynik."
+            ],
+            [
+                "Dialogi zbyt trudne i rozwlekłe, widać, że poświęcono im zbyt dużo czasu."
+            ],
+            [
+                "Czuć, że przesadzili z tekstem, lepiej byłoby poświęcić wysiłki na inne części gry."
+            ],
+            [
+                "Przesadzili z dialogami, ich liczba i głębia raczej irytują."
+            ],
+            [
+                "Dialogi wyglądają na surowe i powierzchowne, wrażenie, że zostały napisane w pośpiechu."
+            ],
+            [
+                "Brakuje pracy, wypowiedzi wydają się nienaturalne."
+            ],
+            [
+                "Bardzo słaba praca, trzeba było poświęcić więcej uwagi opracowaniu tekstu."
+            ],
+            [
+                "Dialogi niezłe, ale czasami wydają się pozbawione emocji."
+            ],
+            [
+                "Niektóre wypowiedzi ciekawe, ale ogólnie czuć brak czasu na dopracowanie."
+            ],
+            [
+                "Całkiem w porządku, ale trzeba było skupić się na poprawie dialogów."
+            ],
+            [
+                "Dialogi napisane doskonale, widać, że poświęcono na nie dużo czasu i wysiłku."
+            ],
+            [
+                "Każdy dialog brzmi naturalnie, gra wciąga w atmosferę."
+            ],
+            [
+                "Świetnie przemyślana praca, wypowiedzi dodają grze głębi i realizmu."
+            ],
+            [
+                "Poziomy zbyt skomplikowane i przeładowane detalami, widać, że poświęcono za dużo czasu na projektowanie poziomów."
+            ],
+            [
+                "Projektowanie poziomów zostało przepracowane, przez co gra straciła dynamikę."
+            ],
+            [
+                "Zbyt duży nacisk na poziomach, reszta wyraźnie cierpi."
+            ],
+            [
+                "Poziomy jednorodne i nudne, trzeba było więcej czasu poświęcić na dopracowanie detali."
+            ],
+            [
+                "Projektowanie wydaje się zupełnie nieciekawe, wyraźnie nie poświęcono mu odpowiedniej uwagi."
+            ],
+            [
+                "Bardzo słaba praca, poziomy szybko nudzą się z powodu braku różnorodności."
+            ],
+            [
+                "Poziomy zrobione w porządku, ale miejscami wydaje się, że zabrakło czasu na dopracowanie."
+            ],
+            [
+                "Ogólnie grywalne, ale poziomy mogłyby być ciekawsze przy dodatkowych wysiłkach."
+            ],
+            [
+                "Normalny poziom projektowania, chociaż czuć, że brakowało głębi."
+            ],
+            [
+                "Projektowanie poziomów robi wrażenie swoją przemyślanością i różnorodnością, niesamowita robota."
+            ],
+            [
+                "Widać, że każdy poziom został stworzony z uwagą na detale, wysiłki się opłaciły."
+            ],
+            [
+                "Poziomy wciągają, każdy detal na swoim miejscu, świetnie opracowane."
+            ],
+            [
+                "SI zbyt skomplikowane, co wyraźnie zabrało zasoby z innych części gry."
+            ],
+            [
+                "Czuć, że na SI poświęcono zbyt dużo czasu, przytłacza ono grę."
+            ],
+            [
+                "Zbyt wymyślony SI, lepiej byłoby uprościć go i poświęcić czas na inne aspekty."
+            ],
+            [
+                "SI działa okropnie, brakuje czasu na dopracowanie algorytmów."
+            ],
+            [
+                "Zbyt przewidywalne zachowanie, widać, że temu aspektowi poświęcono za mało czasu."
+            ],
+            [
+                "Absolutnie surowe wykonanie, SI nie spełnia oczekiwań."
+            ],
+            [
+                "Dość adekwatny SI, ale można go było poprawić z dodatkowym czasem."
+            ],
+            [
+                "Działa nieźle, ale brakuje głębi w opracowaniu zachowań."
+            ],
+            [
+                "Ogólnie w porządku, ale widać, że nad SI można było jeszcze popracować."
+            ],
+            [
+                "SI zaskakuje swoją logicznością i skomplikowaniem, widać, że poświęcono mu dużo czasu i wysiłku."
+            ],
+            [
+                "Zachowanie postaci wygląda realistycznie, świetna robota."
+            ],
+            [
+                "Świetne wykonanie, SI dodaje grze głębi i realizmu."
+            ],
+            [
+                "Świat przeładowany detalami, przez co gra staje się ciężka i toporna."
+            ],
+            [
+                "Czuć, że projektowi świata poświęcono za dużo uwagi, co odbiło się na innych aspektach."
+            ],
+            [
+                "Zbyt szczegółowy i dopracowany świat, przez co gra traci dynamikę."
+            ],
+            [
+                "Świat wygląda pustawo i niedopracowany, trzeba było poświęcić więcej czasu."
+            ],
+            [
+                "Projektowanie świata nudne i jednorodne, zupełnie nie przyciąga."
+            ],
+            [
+                "Bardzo słaba praca, brakuje dopracowania i uwagi w detale świata."
+            ],
+            [
+                "Projektowanie świata całkiem w porządku, ale wyraźnie brakuje do dopracowania i różnorodności."
+            ],
+            [
+                "Są interesujące elementy projektowania świata, ale ogólnie wszystko wydaje się nieco surowe."
+            ],
+            [
+                "W porządku, ale gdyby poświęcono więcej czasu, świat byłby znacznie lepszy."
+            ],
+            [
+                "Projektowanie świata zachwyca swoją dopracowaniem i uwagą do detali."
+            ],
+            [
+                "Świat jest głęboki i wciągający, widać, że poświęcono na niego dużo czasu."
+            ],
+            [
+                "Wspaniała robota, projektowanie całkowicie pochłania w atmosferę."
+            ],
+            [
+                "Grafika zbyt dopracowana, ale nie poprawia to ogólnego wrażenia z gry."
+            ],
+            [
+                "Na grafikę wyraźnie poświęcono więcej czasu niż trzeba było, reszta wydaje się niedopracowana."
+            ],
+            [
+                "Przesadzili z detalami, lepiej byłoby skupić się na innych aspektach."
+            ],
+            [
+                "Grafika wygląda przestarzale, trzeba było więcej czasu na poprawę jakości."
+            ],
+            [
+                "Bardzo słaby poziom grafiki, gra wygląda niechlujnie, poświęcono zbyt mało czasu na ten ważny aspekt."
+            ],
+            [
+                "Wrażenie, że grafika została zrobiona w pośpiechu, wcale nie cieszy oczu."
+            ],
+            [
+                "Grafika całkiem znośna, ale wyraźnie brakuje detali."
+            ],
+            [
+                "Widać, że nad grafiką poświęcono czas, ale trzeba było przyłożyć więcej wysiłku."
+            ],
+            [
+                "Ogólnie w porządku, ale czuć brak czasu na dopracowanie grafiki."
+            ],
+            [
+                "Grafika niesamowita, każdy detal wygląda doskonale."
+            ],
+            [
+                "Widać, że poświęcono dużo wysiłku na grafikę, gra cieszy swoją wizualną stroną."
+            ],
+            [
+                "Wspaniała grafika, widać, że poświęcono na nią dużo czasu."
+            ],
+            [
+                "Dźwięk jest przeładowany detalami, co tylko przeszkadza, zamiast pomagać."
+            ],
+            [
+                "Na część dźwiękową poświęcono zbyt dużo czasu, lepiej było przeznaczyć wysiłki na inne aspekty."
+            ],
+            [
+                "Wrażenie, że dźwiękowi poświęcono zbyt dużo uwagi, przez co cierpią inne elementy."
+            ],
+            [
+                "Dźwięk jest zbyt jednostajny i nudny, trzeba było więcej czasu na opracowanie."
+            ],
+            [
+                "Jakość dźwięku rozczarowuje, wszystko brzmi bardzo przeciętnie."
+            ],
+            [
+                "Wrażenie, że część dźwiękowa została stworzona w pośpiechu, wcale nie robi wrażenia."
+            ],
+            [
+                "Dźwięk jest całkiem w porządku, ale czasami wydaje się zbyt prosty."
+            ],
+            [
+                "Niektóre momenty brzmią dobrze, ale ogólnie czuć brak uwagi do detali dźwięku."
+            ],
+            [
+                "Dźwięk całkiem niezły, ale można było włożyć więcej wysiłku w poprawę jakości."
+            ],
+            [
+                "Skład dźwiękowy jest doskonały, każdy detal brzmi harmonijnie."
+            ],
+            [
+                "Dźwięk opracowany na najwyższym poziomie, świetnie uzupełnia atmosferę gry."
+            ],
+            [
+                "Wspaniała praca, dźwięk sprawia, że gra staje się jeszcze lepsza, widać, że poświęcono dużo uwagi."
+            ],
+            [
+                "Zupełnie rozczarowany, poprzednia część była o kilka poziomów wyżej."
+            ],
+            [
+                "Wrażenie, że stracili to, za co kochaliśmy poprzednią część."
+            ],
+            [
+                "Poprzednia część była dopracowana i wciągająca, a ta to po prostu krok wstecz."
+            ],
+            [
+                "W nowej części coś poszło nie tak, stara wersja wyglądała bardziej spójnie."
+            ],
+            [
+                "Grać można, ale poprzednia część była bardziej wciągająca."
+            ],
+            [
+                "Są ciekawe momenty, ale w porównaniu do poprzedniej części, ta trochę przegrywa."
+            ],
+            [
+                "Nowa gra robi wrażenie, przebija poprzednią część we wszystkich aspektach!"
+            ],
+            [
+                "To ogromna poprawa, nowa część jest po prostu wspaniała w porównaniu do poprzedniej."
+            ],
+            [
+                "Przewyższyli sami siebie, nowa część wyznacza standard dla całej serii!"
+            ],
+            [
+                "Rozmiar gry jest po prostu ogromny, musiałem usunąć inne aplikacje, żeby ją zainstalować."
+            ],
+            [
+                "Zajmuje za dużo miejsca, wyraźnie można było ją zoptymalizować lepiej."
+            ],
+            [
+                "Wrażenie, że połowa objętości to po prostu zbędne, gra jest nieuzasadniona zbyt ciężka."
+            ],
+            [
+                "Waży dużo, ale ogólnie jest to do zniesienia, można by było postarać się zmniejszyć rozmiar."
+            ],
+            [
+                "Duży rozmiar pamięci gry trochę niepokoi, ale ogólnie to nie jest krytyczne."
+            ],
+            [
+                "Chciałbym, żeby gra zajmowała mniej miejsca na dysku, ale nie jest to takie złe."
+            ],
+            [
+                "Zaskoczony, jak udało im się pomieścić tyle w rozsądnej wielkości, świetna optymalizacja!"
+            ],
+            [
+                "Rozmiar gry miło zaskoczył, szczególnie biorąc pod uwagę jej skalę."
+            ],
+            [
+                "Po prostu niewiarygodne, że taką jakościową grę można zmieścić w tak małej objętości."
+            ],
+            [
+                "Gra całkowicie nieoptymalizowana, nawet na dobrym urządzeniu działa z trudem."
+            ],
+            [
+                "Wymagania są po prostu absurdalne, wydaje się, że gra była tworzona bez uwzględnienia możliwości większości graczy."
+            ],
+            [
+                "Stałe lagi i zawieszki, gra jest po prostu niemożliwa do grania, optymalizacja nieudana."
+            ],
+            [
+                "Ogólnie działa w porządku, ale czasami widać spadki wydajności."
+            ],
+            [
+                "Wymagania gry są wysokie, ale z ustawieniami można grać bez większych problemów."
+            ],
+            [
+                "Miejscami odczuwalny brak optymalizacji, ale ogólnie do zniesienia."
+            ],
+            [
+                "Świetna optymalizacja, działa idealnie nawet na starszym sprzęcie!"
+            ],
+            [
+                "Gra uruchamia się i działa bezbłędnie, czuć solidną pracę nad wydajnością."
+            ],
+            [
+                "Po prostu zdumiewające, że taka gra jest tak dobrze zoptymalizowana i nie wymaga mocnego urządzenia."
+            ],
+            [
+                "Absolutnie nie warte swojej ceny, gra jest za droga w stosunku do tego, co oferuje."
+            ],
+            [
+                "Cena zdecydowanie zawyżona, czuję się oszukany."
+            ],
+            [
+                "Nie rozumiem, za co taka wysoka cena, to całkowicie nieuzasadnione."
+            ],
+            [
+                "Cena gry wydaje się nieuzasadniona wysoka, ale może komuś to pasuje."
+            ],
+            [
+                "Za drogo jak na ten poziom, chciałbym widzieć cenę niższą."
+            ],
+            [
+                "Grać można, ale za tę cenę spodziewałem się więcej."
+            ],
+            [
+                "Cena trochę za wysoka, ale ogólnie gra warta swojej ceny."
+            ],
+            [
+                "Stosunek cena-jakość normalny, chociaż czuję, że można by było obniżyć cenę."
+            ],
+            [
+                "Dobra gra za swoją cenę, ale nic nadzwyczajnego."
+            ],
+            [
+                "Cena całkiem adekwatna do tego, co oferuje gra."
+            ],
+            [
+                "Dobre proporcje ceny i jakości, jestem zadowolony."
+            ],
+            [
+                "Warta swojej ceny, nie żałuję zakupu."
+            ],
+            [
+                "Cena po prostu świetna, gra warta każdej wydanej na nią złotówki."
+            ],
+            [
+                "Uczciwa cena, biorąc pod uwagę, jak dobra jest ta gra."
+            ],
+            [
+                "To jeden z tych przypadków, kiedy jakość zdecydowanie przewyższa oczekiwania za taką cenę."
+            ],
+            [
+                "Minęło zbyt mało czasu od wydania poprzedniej części, jeszcze nie zdążyłem się nią nacieszyć, a już jest nowe kontynuacja."
+            ],
+            [
+                "Wydaje się, że deweloperzy się spieszą, wypuszczając gry jedna po drugiej, co na pewno nie wyszło na dobre."
+            ],
+            [
+                "Jeszcze nie skończyłem grać w poprzednią część, a już tu druga, po co tak szybko?"
+            ],
+            [
+                "Nowa część wydaje się zbędna, poprzednia gra dopiero zaczęła być omawiana, a teraz wszystko zapomniane."
+            ],
+            [
+                "Wydanie nowej części gry tak szybko po pierwszej psuje wrażenie, lepiej byłoby dać więcej czasu na grę i cieszenie się poprzednią częścią."
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ]
+        ]
+    ]
+}

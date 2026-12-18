@@ -1,0 +1,3438 @@
+{
+    "c2array": true,
+    "size": [
+        1,
+        1142,
+        1
+    ],
+    "data": [
+        [
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "AMAZING"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "VERY BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "BAD"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "NORMAL"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ],
+            [
+                "VERY GOOD"
+            ]
+        ]
+    ]
+}

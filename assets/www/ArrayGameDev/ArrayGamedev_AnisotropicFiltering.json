@@ -1,0 +1,98 @@
+{
+    "c2array": true,
+    "size": [
+        8,
+        3,
+        1
+    ],
+    "data": [
+        [
+            [
+                -10
+            ],
+            [
+                -999
+            ],
+            [
+                0
+            ]
+        ],
+        [
+            [
+                -10
+            ],
+            [
+                "Point Filtering"
+            ],
+            [
+                1
+            ]
+        ],
+        [
+            [
+                1178
+            ],
+            [
+                "Bilinear Filtering"
+            ],
+            [
+                2
+            ]
+        ],
+        [
+            [
+                5805
+            ],
+            [
+                "Trilinear Filtering"
+            ],
+            [
+                3
+            ]
+        ],
+        [
+            [
+                6933
+            ],
+            [
+                "2x Anisotropic Filtering"
+            ],
+            [
+                4
+            ]
+        ],
+        [
+            [
+                7811
+            ],
+            [
+                "4x Anisotropic Filtering"
+            ],
+            [
+                5
+            ]
+        ],
+        [
+            [
+                8257
+            ],
+            [
+                "8x Anisotropic Filtering"
+            ],
+            [
+                6
+            ]
+        ],
+        [
+            [
+                9222
+            ],
+            [
+                "16x Anisotropic Filtering"
+            ],
+            [
+                7
+            ]
+        ]
+    ]
+}

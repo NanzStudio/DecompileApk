@@ -1,0 +1,1512 @@
+{
+    "c2array": true,
+    "size": [
+        1,
+        500,
+        1
+    ],
+    "data": [
+        [
+            [
+                "Sama sekali tidak memenuhi harapan, kecewa."
+            ],
+            [
+                "Itu sangat buruk, tidak merekomendasikan."
+            ],
+            [
+                "Tidak melihat sesuatu yang baik dalam ini."
+            ],
+            [
+                "Benar-benar membuang waktu."
+            ],
+            [
+                "Sangat membosankan, hampir tidak tahan."
+            ],
+            [
+                "Sama sekali tidak sepadan."
+            ],
+            [
+                "Menyesal telah menghabiskan uang untuk ini."
+            ],
+            [
+                "Ini yang terburuk yang pernah saya coba."
+            ],
+            [
+                "Tidak ada kesenangan dalam prosesnya."
+            ],
+            [
+                "Sungguh menjijikkan, tidak mengerti bagaimana ini bisa disukai seseorang."
+            ],
+            [
+                "Sangat rendah kualitasnya, jelas bukan untuk saya."
+            ],
+            [
+                "Sama sekali tidak merekomendasikan, pengalaman terlalu buruk."
+            ],
+            [
+                "Tidak ada kata-kata untuk menggambarkan betapa buruknya ini."
+            ],
+            [
+                "Terasa seperti dibuat dengan tergesa-gesa dan tanpa usaha."
+            ],
+            [
+                "Benar-benar kecewa, mengharapkan lebih banyak."
+            ],
+            [
+                "Tidak akan pernah kembali ke ini lagi."
+            ],
+            [
+                "Tidak melihat ada makna dalam ini."
+            ],
+            [
+                "Bahkan dengan diskon besar pun tidak merekomendasikan."
+            ],
+            [
+                "Tidak suka sejak awal."
+            ],
+            [
+                "Ini pengalaman terburuk dalam waktu yang lama."
+            ],
+            [
+                "Bisa lebih baik, tapi sayangnya tidak."
+            ],
+            [
+                "Sangat biasa saja, tidak mengesankan."
+            ],
+            [
+                "Seharusnya bisa lebih baik, tapi ada yang salah."
+            ],
+            [
+                "Mengharapkan lebih, tetapi mendapatkan sedikit."
+            ],
+            [
+                "Tidak terlalu buruk, tapi tetap kecewa."
+            ],
+            [
+                "Ada masalah yang merusak kesan keseluruhan."
+            ],
+            [
+                "Tidak begitu mengerikan, tapi jelas tidak merekomendasikan."
+            ],
+            [
+                "Tidak masuk akal, bukan untuk saya."
+            ],
+            [
+                "Terlihat berusaha, tetapi hasilnya kurang memuaskan."
+            ],
+            [
+                "Tidak suka, tapi ada beberapa hal yang menyelamatkan."
+            ],
+            [
+                "Tidak menarik perhatian saya."
+            ],
+            [
+                "Sulit menyebut ini pengalaman yang baik."
+            ],
+            [
+                "Mencoba, tapi cepat bosan."
+            ],
+            [
+                "Jika terlalu kritis, ini sangat buruk."
+            ],
+            [
+                "Ada beberapa kelebihan, tetapi sangat sedikit."
+            ],
+            [
+                "Buruk, tapi masih bisa ditoleransi."
+            ],
+            [
+                "Bukan yang terburuk yang saya lihat, tapi juga jauh dari yang terbaik."
+            ],
+            [
+                "Tidak bisa mengatakan bahwa saya puas."
+            ],
+            [
+                "Mungkin ada yang menyukainya, tapi jelas bukan saya."
+            ],
+            [
+                "Bukan untuk saya, sayangnya."
+            ],
+            [
+                "Tidak ada yang istimewa, sangat biasa."
+            ],
+            [
+                "Cukup lumayan, tapi tidak mengesankan."
+            ],
+            [
+                "Cukup layak, tapi tidak ingin mencobanya lagi."
+            ],
+            [
+                "Untuk sekali coba, tidak ada yang luar biasa."
+            ],
+            [
+                "Tidak buruk, tapi juga tidak bagus."
+            ],
+            [
+                "Ada momen menarik, tapi secara keseluruhan biasa saja."
+            ],
+            [
+                "Ada yang kurang untuk kesenangan penuh."
+            ],
+            [
+                "Tingkat menengah, tidak ada yang mengejutkan."
+            ],
+            [
+                "Bisa dicoba, tapi jangan berharap banyak."
+            ],
+            [
+                "Tidak buruk, tapi juga tidak baik."
+            ],
+            [
+                "Pengalaman yang cukup biasa, tanpa emosi khusus."
+            ],
+            [
+                "Biasa saja, ada yang lebih baik."
+            ],
+            [
+                "Bisa dicoba jika tidak ada yang lain untuk dilakukan."
+            ],
+            [
+                "Tidak ada kegembiraan atau kekecewaan."
+            ],
+            [
+                "Cukup bisa diterima, tapi tidak ada yang spesial."
+            ],
+            [
+                "Memuaskan, tidak lebih dari itu."
+            ],
+            [
+                "Baik-baik saja, tapi tidak ingin mengulanginya."
+            ],
+            [
+                "Biasa-biasa saja, tapi masih bisa diterima."
+            ],
+            [
+                "Sejujurnya, tidak ada yang sangat berkesan."
+            ],
+            [
+                "Seperti itu, cukup oke."
+            ],
+            [
+                "Itu menyenangkan, meninggalkan emosi positif."
+            ],
+            [
+                "Tidak sempurna, tapi cukup bagus."
+            ],
+            [
+                "Merekomendasikan untuk dicoba, cukup layak."
+            ],
+            [
+                "Saya menyukainya, meskipun ada kekurangannya."
+            ],
+            [
+                "Pengalaman yang cukup baik, bisa saya rekomendasikan."
+            ],
+            [
+                "Cukup menarik, tidak kecewa."
+            ],
+            [
+                "Banyak momen positif, saya puas."
+            ],
+            [
+                "Menghabiskan waktu dengan menyenangkan, pilihan yang baik."
+            ],
+            [
+                "Ada kelebihannya, saya menyukainya."
+            ],
+            [
+                "Bagus, bisa saya rekomendasikan kepada teman."
+            ],
+            [
+                "Saya puas, tingkat yang baik."
+            ],
+            [
+                "Menghabiskan waktu dengan baik, merekomendasikan."
+            ],
+            [
+                "Itu bagus, meskipun tidak sempurna."
+            ],
+            [
+                "Pilihan yang sangat baik, saya menyukainya."
+            ],
+            [
+                "Pengalaman yang baik, bisa dipuji."
+            ],
+            [
+                "Bisa saya rekomendasikan, cukup layak."
+            ],
+            [
+                "Cukup mengesankan, senang telah mencobanya."
+            ],
+            [
+                "Ada beberapa kekurangan, tetapi secara keseluruhan bagus."
+            ],
+            [
+                "Menyenangkan, merekomendasikan."
+            ],
+            [
+                "Cukup baik, puas dengan pilihan saya."
+            ],
+            [
+                "Benar-benar menyukai ini, pilihan yang sangat baik."
+            ],
+            [
+                "Luar biasa, sangat menikmati."
+            ],
+            [
+                "Tidak sempurna, tetapi kesan sangat positif."
+            ],
+            [
+                "Ini benar-benar bagus, bisa saya rekomendasikan dengan yakin."
+            ],
+            [
+                "Sangat menyukainya, di atas rata-rata."
+            ],
+            [
+                "Pengalaman yang luar biasa, hampir sempurna."
+            ],
+            [
+                "Menghabiskan waktu dengan menyenangkan, akan mencobanya lagi."
+            ],
+            [
+                "Ada sedikit kekurangan, tetapi kesan keseluruhan luar biasa."
+            ],
+            [
+                "Tingkat yang sangat baik, jelas layak diperhatikan."
+            ],
+            [
+                "Banyak momen positif, merekomendasikan."
+            ],
+            [
+                "Saya puas, ini berada di tingkat tinggi."
+            ],
+            [
+                "Hampir sempurna, saya sangat menyukainya."
+            ],
+            [
+                "Senang telah mencobanya, itu sepadan."
+            ],
+            [
+                "Pilihan yang baik, terkejut dengan kualitasnya."
+            ],
+            [
+                "Kesan luar biasa, layak mendapat pujian."
+            ],
+            [
+                "Sangat menarik, hanya bisa memuji."
+            ],
+            [
+                "Hampir sempurna, tetapi kurang sedikit untuk kegembiraan penuh."
+            ],
+            [
+                "Luar biasa, pasti akan mencobanya lagi."
+            ],
+            [
+                "Pengalaman yang sangat berkualitas, memenuhi harapan."
+            ],
+            [
+                "Saya akan menilainya hampir sempurna, sangat baik!"
+            ],
+            [
+                "Sangat menyukainya, benar-benar menyenangkan!"
+            ],
+            [
+                "Velemenarik, merekomendasikan kepada semua orang."
+            ],
+            [
+                "Itu luar biasa, saya sangat kagum."
+            ],
+            [
+                "Sangat luar biasa, tidak mengharapkan yang lebih baik."
+            ],
+            [
+                "Sangat baik, kesan yang luar biasa."
+            ],
+            [
+                "Pengalaman yang hebat, saya 100% puas."
+            ],
+            [
+                "Menakjubkan, pekerjaan yang sangat berkualitas."
+            ],
+            [
+                "Merekomendasikan kepada semua orang, ini benar-benar temuan!"
+            ],
+            [
+                "Sempurna, emosinya meluap-luap."
+            ],
+            [
+                "Bravo, ini benar-benar patut diperhatikan!"
+            ],
+            [
+                "Tidak menyangka akan sebagus ini."
+            ],
+            [
+                "Luar biasa, benar-benar menakjubkan."
+            ],
+            [
+                "Benar-benar mengagumkan, ingin lebih dan lebih."
+            ],
+            [
+                "Pekerjaan yang sangat berkualitas, merekomendasikan kepada semua orang."
+            ],
+            [
+                "Mahakarya, benar-benar pantas mendapat perhatian."
+            ],
+            [
+                "Tanpa cela, kualitasnya patut dicatat."
+            ],
+            [
+                "Pengalaman terbaik yang pernah saya miliki."
+            ],
+            [
+                "Luar biasa, tidak ada kata-kata!"
+            ],
+            [
+                "Ini benar-benar tak terlupakan, saya sangat kagum."
+            ],
+            [
+                "Benar-benar luar biasa, yang terbaik yang pernah saya lihat."
+            ],
+            [
+                "Tema dan genre sama sekali tidak cocok, hasilnya mengecewakan."
+            ],
+            [
+                "Ini salah satu keputusan terburuk dalam pemilihan genre dan tema yang pernah saya lihat."
+            ],
+            [
+                "Kombinasi yang benar-benar gagal, semuanya terasa tidak seimbang."
+            ],
+            [
+                "Genre dan tema tampak aneh bersama, tidak menarik minat."
+            ],
+            [
+                "Keputusan untuk menggabungkan genre dan tema terlihat mentah, tidak berhasil mencapai harmoni."
+            ],
+            [
+                "Upaya lemah untuk menggabungkan genre dan tema, saya mengharapkan lebih."
+            ],
+            [
+                "Kombinasi genre dan tema terlihat cukup layak, meskipun tidak mengejutkan."
+            ],
+            [
+                "Cukup bagus, tetapi saya tidak bisa mengatakan bahwa kombinasi genre dan tema sepenuhnya berhasil."
+            ],
+            [
+                "Hasil rata-rata: ada momen menarik, tetapi secara keseluruhan tidak ada yang luar biasa."
+            ],
+            [
+                "Tema dan genre cocok dengan baik, hasilnya menarik."
+            ],
+            [
+                "Pekerjaan yang sangat bagus, terlihat banyak usaha dalam pemilihan kombinasi genre dan tema."
+            ],
+            [
+                "Saya suka bagaimana tema melengkapi genre, meskipun ada beberapa kekurangan kecil."
+            ],
+            [
+                "Kombinasi genre dan tema yang luar biasa, semuanya terasa sangat organik."
+            ],
+            [
+                "Ini adalah contoh luar biasa dari pemilihan genre dan tema yang sukses, sangat menyenangkan."
+            ],
+            [
+                "Genre dan tema saling melengkapi dengan sempurna, terasa tingkat tinggi."
+            ],
+            [
+                "Pemilihan platform dan genre sangat buruk, benar-benar tidak nyaman."
+            ],
+            [
+                "Ini adalah contoh terburuk dari kombinasi genre dan platform yang pernah saya lihat."
+            ],
+            [
+                "Pilihan yang benar-benar tidak nyaman dan tidak cocok, tidak menghasilkan sesuatu yang baik."
+            ],
+            [
+                "Genre dan platform tidak cocok, tidak menikmati prosesnya."
+            ],
+            [
+                "Upaya gagal untuk menggabungkan platform dan genre, saya mengharapkan lebih."
+            ],
+            [
+                "Kombinasi ini terlihat lemah, jelas bisa dibuat lebih baik."
+            ],
+            [
+                "Kombinasi platform dan genre terlihat rata-rata, tidak ada yang istimewa."
+            ],
+            [
+                "Kombinasi yang cukup baik, tetapi saya tidak bisa mengatakan bahwa itu mengesankan."
+            ],
+            [
+                "Cukup untuk sekali coba, meskipun pemilihan platform untuk genre bisa lebih baik."
+            ],
+            [
+                "Sangat cocok untuk genre, nyaman dan menyenangkan."
+            ],
+            [
+                "Pilihan platform yang bagus, genre berkembang dengan baik."
+            ],
+            [
+                "Saya suka bagaimana genre dan platform saling melengkapi."
+            ],
+            [
+                "Kombinasi genre dan platform yang luar biasa, terasa hebat."
+            ],
+            [
+                "Ini adalah contoh sempurna tentang bagaimana memilih platform yang tepat untuk genre."
+            ],
+            [
+                "Semuanya seimbang dengan sempurna, platform dan genre saling melengkapi."
+            ],
+            [
+                "Platform dan peringkat usia sama sekali tidak cocok, ini gagal total."
+            ],
+            [
+                "Pilihan yang sangat buruk, platform sama sekali tidak cocok untuk audiens dengan peringkat ini."
+            ],
+            [
+                "Keputusan yang tidak jelas, sama sekali tidak mempertimbangkan audiens platform."
+            ],
+            [
+                "Platform dan peringkat terlihat aneh bersama, membingungkan."
+            ],
+            [
+                "Kombinasi ini jelas tidak dipikirkan dengan baik, terlihat tidak meyakinkan."
+            ],
+            [
+                "Bukan keputusan terbaik, meskipun bisa lebih buruk."
+            ],
+            [
+                "Secara keseluruhan cukup baik, meskipun platform bisa dipilih dengan lebih baik."
+            ],
+            [
+                "Kombinasi peringkat dan platform terlihat cukup baik, meskipun tanpa kegembiraan."
+            ],
+            [
+                "Keputusan yang wajar, tetapi ada perasaan bahwa sesuatu yang lebih baik bisa dicapai."
+            ],
+            [
+                "Platform dan peringkat usia cocok dengan baik, terlihat bagus."
+            ],
+            [
+                "Kombinasi yang cukup bagus, mempertimbangkan audiens."
+            ],
+            [
+                "Keputusan yang dipikirkan dengan baik, saya menyukainya."
+            ],
+            [
+                "Pilihan platform yang luar biasa untuk peringkat usia, sangat harmonis."
+            ],
+            [
+                "Semuanya dipikirkan dengan matang, platform dan peringkat sangat cocok satu sama lain."
+            ],
+            [
+                "Ini adalah contoh luar biasa tentang bagaimana memilih platform yang tepat untuk audiens."
+            ],
+            [
+                "Sama sekali tidak mengesankan, terasa seperti ini sudah terjadi belum lama ini."
+            ],
+            [
+                "Tidak ada kebaruan, genre dan tema mengulang sesuatu yang sudah membosankan."
+            ],
+            [
+                "Terasa seperti déjà vu, benar-benar tidak menarik untuk mengulang hal yang sama."
+            ],
+            [
+                "Sangat monoton, kombinasi ini sudah terlalu sering digunakan."
+            ],
+            [
+                "Tidak ada rasa kebaruan, semuanya terlalu dapat ditebak dan membosankan."
+            ],
+            [
+                "Terlihat bahwa terlalu banyak usaha dihabiskan untuk mesin, padahal itu tidak begitu penting untuk permainan."
+            ],
+            [
+                "Mesinnya terlihat rumit, tetapi itu tidak meningkatkan kesan keseluruhan permainan."
+            ],
+            [
+                "Mesinnya diperbarui, tetapi tidak ada cukup waktu untuk hal lainnya."
+            ],
+            [
+                "Mesin terlihat kurang matang, jelas tidak mendapatkan perhatian yang cukup."
+            ],
+            [
+                "Terasa bahwa setengah dari fitur tidak berfungsi dengan benar, seharusnya lebih banyak waktu diberikan untuk mesin."
+            ],
+            [
+                "Sama sekali tidak menarik, seluruh permainan menderita karena mesin yang belum sempurna."
+            ],
+            [
+                "Mesinnya berfungsi dengan baik, tetapi terlihat bisa lebih baik dengan tambahan waktu."
+            ],
+            [
+                "Cukup bisa dimainkan, tetapi beberapa aspek mesin jelas membutuhkan perbaikan dan penyempurnaan."
+            ],
+            [
+                "Terasa bahwa mesin tidak sepenuhnya memanfaatkan potensi permainan, bisa diperbaiki lebih lanjut."
+            ],
+            [
+                "Mesin dibuat dengan standar tinggi, terlihat bahwa upaya dan waktu yang diberikan tidak sia-sia."
+            ],
+            [
+                "Aspek mesin permainan yang dirancang dengan baik, semuanya berjalan stabil dan tanpa masalah."
+            ],
+            [
+                "Mesin mengesankan dengan kelancaran dan fungsionalitasnya, jelas banyak waktu dan usaha yang diberikan."
+            ],
+            [
+                "Gameplay dibuat lebih kompleks, padahal tidak perlu, lebih baik fokus pada aspek lain."
+            ],
+            [
+                "Terasa bahwa terlalu banyak mekanisme ditambahkan, seharusnya lebih memperhatikan aspek lain dari permainan."
+            ],
+            [
+                "Terlalu banyak waktu dihabiskan untuk mengembangkan prosesnya, sementara aspek lainnya kurang diperhatikan."
+            ],
+            [
+                "Gameplay terlalu monoton, seharusnya lebih banyak waktu dihabiskan untuk menciptakan mekanisme yang menarik."
+            ],
+            [
+                "Proses permainan terasa belum matang dan kurang dipikirkan, jelas aspek gameplay masih kurang sempurna."
+            ],
+            [
+                "Terasa bahwa pengembang tidak cukup memperhatikan variasi dalam gameplay."
+            ],
+            [
+                "Gameplay cukup menarik, tetapi kurang dalam dan bervariasi."
+            ],
+            [
+                "Ada momen yang bagus, tetapi secara keseluruhan terasa kurang waktu untuk menyempurnakan detail gameplay."
+            ],
+            [
+                "Biasa saja, tetapi seharusnya lebih banyak usaha dalam menciptakan gameplay yang menarik."
+            ],
+            [
+                "Gameplay dipikirkan hingga detail terkecil, permainan menarik sejak menit pertama."
+            ],
+            [
+                "Terlihat bahwa pengembang menghabiskan banyak waktu untuk menciptakan gameplay yang menarik dan seimbang."
+            ],
+            [
+                "Gameplay luar biasa, semuanya berjalan harmonis, usaha yang diberikan tidak sia-sia."
+            ],
+            [
+                "Terlalu banyak waktu dihabiskan untuk alur cerita, sehingga permainan terasa terlalu berat."
+            ],
+            [
+                "Kisah dan alur cerita terlalu kompleks dan terlalu detail, di bagian lain terlihat kurang diperhatikan."
+            ],
+            [
+                "Terasa bahwa misi dan cerita mengambil semua perhatian, sementara aspek lain terabaikan."
+            ],
+            [
+                "Alur cerita terlihat biasa saja dan membosankan, kurang waktu untuk mengembangkan detail."
+            ],
+            [
+                "Misi terlalu monoton, terasa dibuat terburu-buru."
+            ],
+            [
+                "Benar-benar mengecewakan, jelas bahwa cerita tidak mendapatkan perhatian yang cukup."
+            ],
+            [
+                "Kisahnya menarik, tetapi di beberapa bagian terasa belum sempurna, seharusnya ada lebih banyak usaha."
+            ],
+            [
+                "Misi cukup bagus, tetapi kurang dalam dan orisinal."
+            ],
+            [
+                "Secara keseluruhan baik, tetapi terasa bahwa cerita bisa dibuat lebih baik dengan waktu tambahan."
+            ],
+            [
+                "Alur cerita luar biasa, setiap detail dipikirkan dengan matang, usaha yang diberikan benar-benar membuahkan hasil."
+            ],
+            [
+                "Misi sangat menarik dan bervariasi, terlihat bahwa banyak perhatian diberikan kepada mereka."
+            ],
+            [
+                "Kisahnya sangat mendalam dan menarik, hasil yang luar biasa."
+            ],
+            [
+                "Dialog terlalu rumit dan bertele-tele, jelas terlalu banyak waktu dihabiskan untuk itu."
+            ],
+            [
+                "Terasa bahwa terlalu banyak teks, sebaiknya usaha lebih difokuskan ke bagian lain dari permainan."
+            ],
+            [
+                "Dialog terlalu berlebihan, jumlah dan kedalamannya justru membuatnya mengganggu."
+            ],
+            [
+                "Dialog terlihat belum matang dan dangkal, terasa seperti ditulis dengan terburu-buru."
+            ],
+            [
+                "Kurangnya pengembangan yang baik, percakapan terasa tidak alami."
+            ],
+            [
+                "Pekerjaan yang sangat lemah, seharusnya lebih banyak usaha yang diberikan dalam pengembangan teks."
+            ],
+            [
+                "Dialog cukup baik, tetapi terkadang terasa kurang emosional."
+            ],
+            [
+                "Beberapa percakapan menarik, tetapi secara keseluruhan terasa kurang waktu untuk penyempurnaan."
+            ],
+            [
+                "Cukup normal, tetapi sebaiknya lebih difokuskan pada peningkatan kualitas dialog."
+            ],
+            [
+                "Dialog ditulis dengan luar biasa, terlihat bahwa banyak waktu dan usaha telah dicurahkan."
+            ],
+            [
+                "Setiap dialog terdengar alami, permainan benar-benar membangun suasana."
+            ],
+            [
+                "Pekerjaan yang sangat baik, percakapan menambah kedalaman dan realisme pada permainan."
+            ],
+            [
+                "Level terlalu sulit dan terlalu banyak detail, terlihat bahwa terlalu banyak waktu dihabiskan untuk desain level."
+            ],
+            [
+                "Desain level terlalu diperhatikan, akibatnya permainan kehilangan dinamika."
+            ],
+            [
+                "Terlalu banyak fokus pada level, sementara aspek lain jelas menderita."
+            ],
+            [
+                "Level terlalu monoton dan membosankan, seharusnya lebih banyak waktu diberikan untuk pengembangan detail."
+            ],
+            [
+                "Desain terasa tidak menarik sama sekali, jelas tidak mendapatkan perhatian yang cukup."
+            ],
+            [
+                "Pekerjaan yang sangat lemah, level cepat terasa membosankan karena kurangnya variasi."
+            ],
+            [
+                "Level dibuat dengan baik, tetapi terkadang terasa kurang waktu untuk penyempurnaan."
+            ],
+            [
+                "Secara keseluruhan bisa dimainkan, tetapi level bisa lebih menarik dengan usaha tambahan."
+            ],
+            [
+                "Tingkat desain yang cukup baik, meskipun terasa kurang mendalam."
+            ],
+            [
+                "Desain level mengesankan dengan keragamannya, pekerjaan yang luar biasa."
+            ],
+            [
+                "Terlihat bahwa setiap level dibuat dengan perhatian terhadap detail, usaha yang diberikan sangat berharga."
+            ],
+            [
+                "Level sangat menarik, setiap detail ada di tempatnya, sangat baik dikembangkan."
+            ],
+            [
+                "AI terlalu sulit, jelas menguras sumber daya dari aspek lain dalam permainan."
+            ],
+            [
+                "Terasa bahwa terlalu banyak waktu dihabiskan untuk AI, yang justru membebani permainan."
+            ],
+            [
+                "AI terlalu rumit, sebaiknya pengembang menyederhanakannya dan memberikan lebih banyak waktu untuk aspek lain."
+            ],
+            [
+                "AI bekerja dengan sangat buruk, kurang waktu untuk penyempurnaan algoritma."
+            ],
+            [
+                "Perilaku terlalu dapat ditebak, terlihat bahwa aspek ini kurang mendapatkan perhatian."
+            ],
+            [
+                "Implementasi yang benar-benar belum matang, AI tidak sesuai dengan harapan."
+            ],
+            [
+                "AI cukup masuk akal, tetapi bisa lebih baik dengan tambahan waktu untuk pengembangan."
+            ],
+            [
+                "Bekerja dengan baik, tetapi kurang kedalaman dalam perilaku."
+            ],
+            [
+                "Secara keseluruhan cukup baik, tetapi terlihat bahwa AI bisa lebih disempurnakan."
+            ],
+            [
+                "AI mengesankan dengan logika dan kompleksitasnya, jelas banyak waktu dan usaha yang diinvestasikan."
+            ],
+            [
+                "Perilaku karakter tampak realistis, pekerjaan yang luar biasa."
+            ],
+            [
+                "Eksekusi yang luar biasa, AI menambahkan kedalaman dan realisme pada permainan."
+            ],
+            [
+                "Dunia terlalu penuh dengan detail, membuat permainan terasa berat dan kikuk."
+            ],
+            [
+                "Terasa bahwa desain dunia mendapatkan terlalu banyak perhatian, yang berdampak pada aspek lain."
+            ],
+            [
+                "Dunia terlalu detail dan terlalu dikembangkan, menyebabkan permainan kehilangan dinamika."
+            ],
+            [
+                "Dunia terlihat kosong dan belum selesai, seharusnya lebih banyak waktu dihabiskan untuk itu."
+            ],
+            [
+                "Desain dunia membosankan dan monoton, sama sekali tidak menarik."
+            ],
+            [
+                "Pekerjaan yang sangat lemah, kurangnya perhatian terhadap detail dalam dunia permainan."
+            ],
+            [
+                "Desain dunia cukup baik, tetapi jelas masih kurang pengembangan dan variasi."
+            ],
+            [
+                "Ada elemen desain dunia yang menarik, tetapi secara keseluruhan masih terasa belum matang."
+            ],
+            [
+                "Cukup baik, tetapi jika lebih banyak waktu diberikan, dunia permainan akan jauh lebih baik."
+            ],
+            [
+                "Desain dunia sangat mengesankan dengan perhatiannya terhadap detail."
+            ],
+            [
+                "Dunia terasa mendalam dan menarik, terlihat bahwa banyak waktu telah diinvestasikan."
+            ],
+            [
+                "Pekerjaan yang luar biasa, desain benar-benar membenamkan pemain dalam atmosfer permainan."
+            ],
+            [
+                "Grafik terlalu detail, tetapi itu tidak benar-benar meningkatkan kesan keseluruhan permainan."
+            ],
+            [
+                "Terlihat bahwa terlalu banyak waktu dihabiskan untuk grafik, sementara bagian lain tampak kurang berkembang."
+            ],
+            [
+                "Terlalu fokus pada detail grafis, lebih baik jika aspek lain mendapatkan perhatian lebih."
+            ],
+            [
+                "Grafik terlihat ketinggalan zaman, seharusnya lebih banyak waktu diberikan untuk peningkatan kualitas."
+            ],
+            [
+                "Tingkat grafis yang sangat lemah, permainan terlihat tidak rapi, terlalu sedikit perhatian diberikan pada aspek penting ini."
+            ],
+            [
+                "Terasa bahwa grafik dibuat dengan tergesa-gesa, sama sekali tidak menyenangkan untuk dilihat."
+            ],
+            [
+                "Grafik cukup lumayan, tetapi jelas kurang detail."
+            ],
+            [
+                "Terlihat bahwa grafis telah dikerjakan, tetapi seharusnya lebih banyak usaha yang diberikan."
+            ],
+            [
+                "Secara keseluruhan cukup baik, tetapi terasa kurang waktu untuk penyempurnaan grafis."
+            ],
+            [
+                "Grafis luar biasa, setiap detail terlihat menakjubkan."
+            ],
+            [
+                "Terlihat bahwa banyak usaha telah diinvestasikan dalam grafis, permainan menyenangkan secara visual."
+            ],
+            [
+                "Grafis yang luar biasa, jelas banyak waktu yang dihabiskan untuk itu."
+            ],
+            [
+                "Suara terlalu penuh dengan detail, yang justru mengganggu daripada membantu."
+            ],
+            [
+                "Terlalu banyak waktu dihabiskan untuk aspek suara, sebaiknya usaha lebih tersebar ke bagian lain."
+            ],
+            [
+                "Terasa bahwa terlalu banyak perhatian diberikan pada suara, menyebabkan aspek lain terabaikan."
+            ],
+            [
+                "Suara terlalu monoton dan membosankan, seharusnya lebih banyak waktu diberikan untuk pengembangannya."
+            ],
+            [
+                "Kualitas suara mengecewakan, semuanya terdengar sangat biasa saja."
+            ],
+            [
+                "Terasa bahwa bagian suara dibuat dengan terburu-buru, sama sekali tidak mengesankan."
+            ],
+            [
+                "Suara cukup baik, tetapi terkadang terasa terlalu sederhana."
+            ],
+            [
+                "Beberapa momen terdengar bagus, tetapi secara keseluruhan terasa kurang perhatian terhadap detail suara."
+            ],
+            [
+                "Suara yang lumayan, tetapi seharusnya lebih banyak usaha diberikan untuk meningkatkan kualitasnya."
+            ],
+            [
+                "Aspek suara luar biasa, setiap detail terdengar harmonis."
+            ],
+            [
+                "Suara dikembangkan dengan standar tinggi, sangat mendukung atmosfer permainan."
+            ],
+            [
+                "Pekerjaan yang luar biasa, suara membuat permainan semakin baik, terlihat bahwa banyak perhatian diberikan."
+            ],
+            [
+                "Sangat kecewa, bagian sebelumnya jauh lebih baik."
+            ],
+            [
+                "Terasa bahwa mereka kehilangan sesuatu yang membuat kita menyukai bagian sebelumnya."
+            ],
+            [
+                "Bagian sebelumnya lebih matang dan menarik, sedangkan ini justru terasa seperti langkah mundur."
+            ],
+            [
+                "Di bagian baru ini ada sesuatu yang hilang, versi sebelumnya terasa lebih lengkap."
+            ],
+            [
+                "Masih bisa dimainkan, tetapi bagian sebelumnya terasa lebih menarik."
+            ],
+            [
+                "Ada momen menarik, tetapi dibandingkan dengan bagian sebelumnya, ini sedikit kalah."
+            ],
+            [
+                "Permainan baru sangat mengesankan, jauh lebih baik daripada bagian sebelumnya!"
+            ],
+            [
+                "Peningkatan besar, bagian baru ini luar biasa dibandingkan dengan sebelumnya."
+            ],
+            [
+                "Mereka melampaui ekspektasi, bagian baru ini menetapkan standar baru untuk seluruh seri!"
+            ],
+            [
+                "Ukuran permainan sangat besar, saya harus menghapus aplikasi lain untuk menginstalnya."
+            ],
+            [
+                "Terlalu banyak memakan ruang, jelas bisa lebih dioptimalkan."
+            ],
+            [
+                "Terasa bahwa setengah dari ukuran file ini tidak perlu, permainan terasa terlalu berat."
+            ],
+            [
+                "Ukuran besar, tetapi masih bisa diterima, seharusnya ada usaha untuk menguranginya."
+            ],
+            [
+                "Ukuran memori permainan sedikit mengganggu, tetapi tidak terlalu kritis."
+            ],
+            [
+                "Saya berharap permainan ini lebih kecil ukurannya, tetapi ini masih cukup baik."
+            ],
+            [
+                "Terkejut bagaimana mereka bisa memasukkan begitu banyak konten dalam ukuran yang cukup masuk akal, optimasi yang luar biasa!"
+            ],
+            [
+                "Ukuran permainan mengejutkan, terutama dengan skalanya."
+            ],
+            [
+                "Sungguh luar biasa bahwa permainan berkualitas seperti ini bisa muat dalam ukuran yang relatif kecil."
+            ],
+            [
+                "Permainan benar-benar tidak dioptimalkan, bahkan di perangkat yang bagus berjalan dengan buruk."
+            ],
+            [
+                "Persyaratan terlalu berlebihan, tampaknya permainan ini dibuat tanpa mempertimbangkan mayoritas pemain."
+            ],
+            [
+                "Lag dan gangguan konstan, benar-benar tidak bisa dimainkan, optimasi sangat buruk."
+            ],
+            [
+                "Secara keseluruhan bekerja dengan baik, tetapi kadang-kadang ada penurunan performa."
+            ],
+            [
+                "Permainan cukup berat, tetapi dengan pengaturan yang tepat masih bisa dimainkan."
+            ],
+            [
+                "Terkadang terasa kurang optimal, tetapi masih bisa ditoleransi."
+            ],
+            [
+                "Optimasi luar biasa, bekerja sempurna bahkan di perangkat lama!"
+            ],
+            [
+                "Permainan berjalan dengan sangat lancar, terlihat bahwa optimasi dikerjakan dengan sangat baik."
+            ],
+            [
+                "Sungguh menakjubkan bahwa permainan ini begitu baik dioptimalkan dan tidak memerlukan perangkat kelas atas."
+            ],
+            [
+                "Benar-benar tidak sepadan dengan harganya, permainan terlalu mahal untuk apa yang ditawarkan."
+            ],
+            [
+                "Harga terlalu tinggi, saya merasa tertipu."
+            ],
+            [
+                "Saya tidak mengerti mengapa harga setinggi ini, sama sekali tidak masuk akal."
+            ],
+            [
+                "Harga permainan terasa tidak masuk akal, tetapi mungkin ada yang menganggapnya sepadan."
+            ],
+            [
+                "Terlalu mahal untuk kualitas seperti ini, seharusnya lebih murah."
+            ],
+            [
+                "Masih bisa dimainkan, tetapi dengan harga seperti ini saya mengharapkan lebih banyak."
+            ],
+            [
+                "Harganya sedikit tinggi, tetapi secara keseluruhan permainan ini masih layak dibeli."
+            ],
+            [
+                "Rasio harga terhadap kualitas cukup baik, meskipun terasa bahwa harganya bisa lebih rendah."
+            ],
+            [
+                "Permainan yang layak untuk harganya, tetapi tidak ada yang luar biasa."
+            ],
+            [
+                "Harga cukup adil untuk apa yang ditawarkan oleh permainan."
+            ],
+            [
+                "Rasio harga dan kualitas sangat baik, saya puas."
+            ],
+            [
+                "Layak untuk dibeli, saya tidak menyesal membelinya."
+            ],
+            [
+                "Harga luar biasa, permainan ini sepadan dengan setiap rupiah yang dikeluarkan."
+            ],
+            [
+                "Harga yang jujur, mengingat betapa bagusnya permainan ini."
+            ],
+            [
+                "Ini salah satu kasus di mana kualitas melebihi ekspektasi dengan harga yang diberikan."
+            ],
+            [
+                "Waktu antara rilis bagian sebelumnya terlalu singkat, bahkan belum sempat menikmatinya, sudah ada kelanjutan baru."
+            ],
+            [
+                "Terasa bahwa pengembang terburu-buru merilis permainan satu demi satu, ini jelas tidak baik untuk kualitas."
+            ],
+            [
+                "Saya bahkan belum menyelesaikan bagian sebelumnya, dan sekarang sudah ada yang baru, kenapa secepat ini?"
+            ],
+            [
+                "Bagian baru terasa tidak perlu, permainan sebelumnya baru saja mulai dibahas, dan sekarang sudah terlupakan."
+            ],
+            [
+                "Rilis bagian baru begitu cepat setelah yang sebelumnya membuat pengalaman terasa kurang, lebih baik jika mereka memberi waktu lebih lama agar pemain bisa menikmati bagian sebelumnya lebih dahulu."
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ]
+        ]
+    ]
+}

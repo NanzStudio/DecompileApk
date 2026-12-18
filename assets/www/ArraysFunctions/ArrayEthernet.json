@@ -1,0 +1,494 @@
+{
+    "c2array": true,
+    "size": [
+        44,
+        3,
+        1
+    ],
+    "data": [
+        [
+            [
+                -10
+            ],
+            [
+                "Ethernet"
+            ],
+            [
+                0
+            ]
+        ],
+        [
+            [
+                -10
+            ],
+            [
+                "Fast Ethernet"
+            ],
+            [
+                1
+            ]
+        ],
+        [
+            [
+                -10
+            ],
+            [
+                "Gigabit Ethernet"
+            ],
+            [
+                2
+            ]
+        ],
+        [
+            [
+                8495
+            ],
+            [
+                "10-Gigabit Ethernet"
+            ],
+            [
+                3
+            ]
+        ],
+        [
+            [
+                9175
+            ],
+            [
+                "15-Gigabit Ethernet"
+            ],
+            [
+                4
+            ]
+        ],
+        [
+            [
+                10651
+            ],
+            [
+                "25-Gigabit Ethernet"
+            ],
+            [
+                5
+            ]
+        ],
+        [
+            [
+                10893
+            ],
+            [
+                "40-Gigabit Ethernet"
+            ],
+            [
+                6
+            ]
+        ],
+        [
+            [
+                11454
+            ],
+            [
+                "50-Gigabit Ethernet"
+            ],
+            [
+                7
+            ]
+        ],
+        [
+            [
+                11660
+            ],
+            [
+                "100-Gigabit Ethernet"
+            ],
+            [
+                8
+            ]
+        ],
+        [
+            [
+                13459
+            ],
+            [
+                "200-Gigabit Ethernet"
+            ],
+            [
+                9
+            ]
+        ],
+        [
+            [
+                14377
+            ],
+            [
+                "400-Gigabit Ethernet"
+            ],
+            [
+                10
+            ]
+        ],
+        [
+            [
+                16387
+            ],
+            [
+                "500-Gigabit Ethernet"
+            ],
+            [
+                11
+            ]
+        ],
+        [
+            [
+                16757
+            ],
+            [
+                "600-Gigabit Ethernet"
+            ],
+            [
+                12
+            ]
+        ],
+        [
+            [
+                18018
+            ],
+            [
+                "1-Terabit Ethernet"
+            ],
+            [
+                13
+            ]
+        ],
+        [
+            [
+                18619
+            ],
+            [
+                "1.5-Terabit Ethernet"
+            ],
+            [
+                14
+            ]
+        ],
+        [
+            [
+                19639
+            ],
+            [
+                "2-Terabit Ethernet"
+            ],
+            [
+                15
+            ]
+        ],
+        [
+            [
+                20371
+            ],
+            [
+                "3-Terabit Ethernet"
+            ],
+            [
+                16
+            ]
+        ],
+        [
+            [
+                20940
+            ],
+            [
+                "5-Terabit Ethernet"
+            ],
+            [
+                17
+            ]
+        ],
+        [
+            [
+                21679
+            ],
+            [
+                "7-Terabit Ethernet"
+            ],
+            [
+                18
+            ]
+        ],
+        [
+            [
+                22541
+            ],
+            [
+                "10-Terabit Ethernet"
+            ],
+            [
+                19
+            ]
+        ],
+        [
+            [
+                23745
+            ],
+            [
+                "15-Terabit Ethernet"
+            ],
+            [
+                20
+            ]
+        ],
+        [
+            [
+                24298
+            ],
+            [
+                "20-Terabit Ethernet"
+            ],
+            [
+                21
+            ]
+        ],
+        [
+            [
+                25392
+            ],
+            [
+                "30-Terabit Ethernet"
+            ],
+            [
+                22
+            ]
+        ],
+        [
+            [
+                26108
+            ],
+            [
+                "50-Terabit Ethernet"
+            ],
+            [
+                23
+            ]
+        ],
+        [
+            [
+                27098
+            ],
+            [
+                "60-Terabit Ethernet"
+            ],
+            [
+                24
+            ]
+        ],
+        [
+            [
+                27949
+            ],
+            [
+                "75-Terabit Ethernet"
+            ],
+            [
+                25
+            ]
+        ],
+        [
+            [
+                28648
+            ],
+            [
+                "85-Terabit Ethernet"
+            ],
+            [
+                26
+            ]
+        ],
+        [
+            [
+                29797
+            ],
+            [
+                "100-Terabit Ethernet"
+            ],
+            [
+                27
+            ]
+        ],
+        [
+            [
+                30621
+            ],
+            [
+                "120-Terabit Ethernet"
+            ],
+            [
+                28
+            ]
+        ],
+        [
+            [
+                31777
+            ],
+            [
+                "150-Terabit Ethernet"
+            ],
+            [
+                29
+            ]
+        ],
+        [
+            [
+                32873
+            ],
+            [
+                "175-Terabit Ethernet"
+            ],
+            [
+                30
+            ]
+        ],
+        [
+            [
+                33770
+            ],
+            [
+                "200-Terabit Ethernet"
+            ],
+            [
+                31
+            ]
+        ],
+        [
+            [
+                34863
+            ],
+            [
+                "250-Terabit Ethernet"
+            ],
+            [
+                32
+            ]
+        ],
+        [
+            [
+                35538
+            ],
+            [
+                "300-Terabit Ethernet"
+            ],
+            [
+                33
+            ]
+        ],
+        [
+            [
+                36538
+            ],
+            [
+                "350-Terabit Ethernet"
+            ],
+            [
+                34
+            ]
+        ],
+        [
+            [
+                37362
+            ],
+            [
+                "500-Terabit Ethernet"
+            ],
+            [
+                35
+            ]
+        ],
+        [
+            [
+                38397
+            ],
+            [
+                "600-Terabit Ethernet"
+            ],
+            [
+                36
+            ]
+        ],
+        [
+            [
+                39110
+            ],
+            [
+                "750-Terabit Ethernet"
+            ],
+            [
+                37
+            ]
+        ],
+        [
+            [
+                40472
+            ],
+            [
+                "900-Terabit Ethernet"
+            ],
+            [
+                38
+            ]
+        ],
+        [
+            [
+                41223
+            ],
+            [
+                "1-Petabit Ethernet"
+            ],
+            [
+                39
+            ]
+        ],
+        [
+            [
+                42092
+            ],
+            [
+                "1.25-Petabit Ethernet"
+            ],
+            [
+                40
+            ]
+        ],
+        [
+            [
+                42909
+            ],
+            [
+                "1.5-Petabit Ethernet"
+            ],
+            [
+                41
+            ]
+        ],
+        [
+            [
+                44236
+            ],
+            [
+                "1.75-Petabit Ethernet"
+            ],
+            [
+                42
+            ]
+        ],
+        [
+            [
+                44885
+            ],
+            [
+                "2-Petabit Ethernet"
+            ],
+            [
+                43
+            ]
+        ]
+    ]
+}

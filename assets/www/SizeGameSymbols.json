@@ -1,0 +1,9 @@
+{
+    "c2dictionary": true,
+    "data": {
+        "digits_0": "Kb",
+        "digits_3": "Mb",
+        "digits_6": "Gb",
+        "digits_9": "Tb"
+    }
+}
